@@ -1,0 +1,12 @@
+﻿@model ktraweb3.Models.HvtComputer
+@{
+    Layout = "_hvtLayout";
+}
+
+<h3>Bạn có chắc muốn xóa?</h3>
+<p><b>@Model.HvtComName</b></p>
+<form asp-action="Delete">
+    <input type="hidden" asp-for="HvtComId" />
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>

@@ -1,0 +1,12 @@
+﻿@model ktraweb3.Models.HvtComputer
+@{
+    Layout = "_hvtLayout";
+}
+
+<h3>Chi tiết HvtComputer</h3>
+<p><b>ID:</b> @Model.HvtComId</p>
+<p><b>Tên:</b> @Model.HvtComName</p>
+<p><b>Giá:</b> @Model.HvtComPrice</p>
+<p><b>Ảnh:</b> @Model.HvtComImage</p>
+<p><b>Tình trạng:</b> @(Model.HvtComStatus ? "Còn hàng" : "Hết hàng")</p>
+<a class="btn btn-secondary" asp-action="Index">Quay lại</a>

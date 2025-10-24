@@ -1,0 +1,40 @@
+﻿@model IEnumerable<ktraweb3.Models.HvtComputer>
+@{
+    ViewData["Title"] = "Danh sách HvtComputer";
+    Layout = "_hvtLayout";
+}
+
+<h2>Danh sách HvtComputer</h2>
+<p>
+    <a class="btn btn-success" asp-action="Create">+ Thêm mới</a>
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Tên</th>
+            <th>Giá</th>
+            <th>Ảnh</th>
+            <th>Còn hàng</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.HvtComId</td>
+                <td>@item.HvtComName</td>
+                <td>@item.HvtComPrice</td>
+                <td>@item.HvtComImage</td>
+                <td>@(item.HvtComStatus ? "✔" : "✖")</td>
+                <td>
+                    <a class="btn btn-primary btn-sm" asp-action="Edit" asp-route-id="@item.HvtComId">Sửa</a>
+                    <a class="btn btn-info btn-sm" asp-action="Details" asp-route-id="@item.HvtComId">Xem</a>
+                    <a class="btn btn-danger btn-sm" asp-action="Delete" asp-route-id="@item.HvtComId">Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

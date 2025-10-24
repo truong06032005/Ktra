@@ -1,0 +1,30 @@
+﻿@model ktraweb3.Models.HvtComputer
+@{
+    ViewData["Title"] = "Thêm mới";
+    Layout = "_hvtLayout";
+}
+
+<h2>Thêm HvtComputer</h2>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label>Tên</label>
+        <input asp-for="HvtComName" class="form-control" />
+        <span asp-validation-for="HvtComName" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label>Giá</label>
+        <input asp-for="HvtComPrice" class="form-control" />
+        <span asp-validation-for="HvtComPrice" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label>Ảnh</label>
+        <input asp-for="HvtComImage" class="form-control" />
+        <span asp-validation-for="HvtComImage" class="text-danger"></span>
+    </div>
+    <div class="form-check">
+        <input asp-for="HvtComStatus" class="form-check-input" />
+        <label class="form-check-label">Còn hàng</label>
+    </div>
+    <button type="submit" class="btn btn-success mt-3">Lưu</button>
+</form>

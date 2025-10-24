@@ -1,0 +1,77 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ktraweb3
+build_property.RootNamespace = ktraweb3
+build_property.ProjectDir = D:\laptringweb\ktraweb3\ktraweb3\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\laptringweb\ktraweb3\ktraweb3
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/HvtComputer/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHZ0Q29tcHV0ZXJcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/HvtComputer/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHZ0Q29tcHV0ZXJcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/HvtComputer/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHZ0Q29tcHV0ZXJcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/HvtComputer/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHZ0Q29tcHV0ZXJcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/HvtComputer/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHZ0Q29tcHV0ZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/HvtHome/HvtContact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHZ0SG9tZVxIdnRDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/HvtHome/HvtIndex.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHZ0SG9tZVxIdnRJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/laptringweb/ktraweb3/ktraweb3/Views/Shared/_hvtLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9odnRMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-jqrlu6kafc
